@@ -1,0 +1,7 @@
+{
+  "name": "Postmark Pals",
+  "description": "A warm, nostalgic postcard exchange platform connecting people through physical mail, featuring AI-powered message inspiration and a global community gallery.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
